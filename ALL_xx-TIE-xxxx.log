@@ -1,6 +1,6 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.15)  15 NOV 2026 17:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.15)  16 NOV 2026 11:34
 entering extended mode
- restricted \write18 enabled.
+ \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
 **c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex
@@ -306,8 +306,16 @@ Package pdftexcmds Info: \pdfdraftmode found.
 Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
 ) (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/tools\shellesc.sty
 Package: shellesc 2023/07/08 v1.0d unified shell escape interface for LaTeX
-Package shellesc Info: Restricted shell escape enabled on input line 77.
-)
+Package shellesc Info: Unrestricted shell escape enabled on input line 75.
+) (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/ifplatform\ifplatform.sty
+Package: ifplatform 2017/10/13 v0.4a Testing for the operating system
+ (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/generic/catchfile\catchfile.sty
+Package: catchfile 2019/12/09 v1.8 Catch the contents of a file (HO)
+ (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)) (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+))
 \c@svg@param@lastpage=\count315
 \svg@box=\box70
 \c@svg@param@currpage=\count316
@@ -422,8 +430,6 @@ Package: soul-ori 2026-03-06 v3.2 letterspacing/underlining (mf)
 \SOUL@ttwidth=\dimen272
 \SOUL@uldp=\dimen273
 \SOUL@ulht=\dimen274
-) (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
-Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
 )) (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/placeins\placeins.sty
 Package: placeins 2005/04/18  v 2.2
 ) (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
@@ -647,7 +653,12 @@ Package caption Info: New subtype `subtable' on input line 238.
 ) (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count365
-) (ALL_xx-TIE-xxxx.aux)
+) (ALL_xx-TIE-xxxx.aux
+LaTeX Info: Redefining \. on input line 26.
+LaTeX Info: Redefining \% on input line 26.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 26.
+)
 \openout1 = `ALL_xx-TIE-xxxx.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
@@ -686,9 +697,8 @@ LaTeX Font Info:    ... okay on input line 29.
 )
 LaTeX Info: Redefining \. on input line 29.
 LaTeX Info: Redefining \% on input line 29.
-Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 29.
 Package hyperref Info: Link coloring OFF on input line 29.
+ (ALL_xx-TIE-xxxx.out) (ALL_xx-TIE-xxxx.out)
 \@outlinefile=\write4
 \openout4 = `ALL_xx-TIE-xxxx.out'.
 
@@ -716,87 +726,17 @@ Underfull \hbox (badness 2556) in paragraph at lines 50--50
 
 LaTeX Font Info:    Font shape `OT1/phv/b/it' in size <9> not available
 (Font)              Font shape `OT1/phv/b/sl' tried instead on input line 51.
-
-LaTeX Warning: Citation `Budhia2011Circular' on page 1 undefined on input line 71.
-
-
-LaTeX Warning: Citation `Mohamed2019PassiveShield' on page 1 undefined on input line 71.
-
-
-LaTeX Warning: Citation `Bosshard2015Optimization' on page 1 undefined on input line 71.
-
-
-LaTeX Warning: Citation `Buchmeier2021' on page 1 undefined on input line 71.
-
-
-LaTeX Warning: Citation `Mohamed2018' on page 1 undefined on input line 71.
-
-
-LaTeX Warning: Citation `Gao2022' on page 1 undefined on input line 71.
-
-
-LaTeX Warning: Citation `Jayalath2022' on page 1 undefined on input line 71.
-
-
-LaTeX Warning: Citation `Budhia2011Circular' on page 1 undefined on input line 73.
-
-
-LaTeX Warning: Citation `Bosshard2016' on page 1 undefined on input line 73.
-
-
-LaTeX Warning: Citation `Buhdia2010' on page 1 undefined on input line 73.
-
-
-LaTeX Warning: Citation `Budhia2013' on page 1 undefined on input line 73.
-
-
-LaTeX Warning: Citation `Budhia2013' on page 1 undefined on input line 73.
-
-
-LaTeX Warning: Citation `Zaheer2014' on page 1 undefined on input line 73.
-
-
-LaTeX Warning: Citation `kim2017' on page 1 undefined on input line 73.
-
-
-LaTeX Warning: Citation `Bosshard2015Optimization' on page 1 undefined on input line 75.
-
-
-LaTeX Warning: Citation `Liang2020Thermal' on page 1 undefined on input line 77.
-
-
-LaTeX Warning: Citation `Mohamed2019PassiveShield' on page 1 undefined on input line 77.
-
-
-LaTeX Warning: Citation `Jayalath2021Review' on page 1 undefined on input line 77.
-
-
-LaTeX Warning: Citation `Bosshard2015Optimization' on page 1 undefined on input line 77.
-
-
-LaTeX Warning: Citation `Mohamed2018' on page 1 undefined on input line 77.
-
-
-LaTeX Warning: Citation `Liang2020Thermal' on page 1 undefined on input line 77.
-
 [1{C:/Users/Carlos/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}
 
 
 ]
 LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <10> not available
 (Font)              Font shape `OT1/phv/m/sl' tried instead on input line 82.
-
-
-LaTeX Warning: Reference `tab:parametros_ipt' on page 2 undefined on input line 83.
-
 LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 123.
-(C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1pcr.fd
+ (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
 )
-
-LaTeX Warning: Reference `fig:capas_acoplador' on page 2 undefined on input line 133.
-
-<Figuras/capas_acoplador.png, id=26, 438.13687pt x 254.45062pt>
+<Figuras/capas_acoplador.png, id=102, 438.13687pt x 254.45062pt>
 File: Figuras/capas_acoplador.png Graphic file (type png)
 <use Figuras/capas_acoplador.png>
 Package pdftex.def Info: Figuras/capas_acoplador.png  used on input line 138.
@@ -806,265 +746,86 @@ Underfull \hbox (badness 10000) in paragraph at lines 143--143
  []\OT1/phv/m/sl/10 . Au-to-ma-ti-za-ci[]on y Ba-rri-dos Pa-ram[]etri-cos en
  []
 
-
-LaTeX Warning: Reference `eq:coef_acoplamiento' on page 2 undefined on input line 154.
-
 [2 <./Figuras/capas_acoplador.png>]
-
-LaTeX Warning: Reference `fig:TXRX' on page 3 undefined on input line 169.
-
-
-Package svg Warning: You didn't enable `shell escape' (or `write18')
-(svg)                so it wasn't possible to launch the Inkscape export
-(svg)                for `Figuras/inductanciaRX_RX10.svg' on input line 175.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:175: Package svg Error: File `inductanciaRX_RX10_svg-tex.pdf' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.175 ...extwidth]{Figuras/inductanciaRX_RX10.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf'
-although `Figuras/inductanciaRX_RX10.svg' was found.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:175: Package svg Error: File `inductanciaRX_RX10_svg-tex.pdf_tex' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.175 ...extwidth]{Figuras/inductanciaRX_RX10.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf_tex'
-although `Figuras/inductanciaRX_RX10.svg' was found.
-
-
-Package svg Warning: You didn't enable `shell escape' (or `write18')
-(svg)                so it wasn't possible to launch the Inkscape export
-(svg)                for `Figuras/inductanciaTX_TX10.svg' on input line 183.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:183: Package svg Error: File `inductanciaTX_TX10_svg-tex.pdf' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.183 ...extwidth]{Figuras/inductanciaTX_TX10.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf'
-although `Figuras/inductanciaTX_TX10.svg' was found.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:183: Package svg Error: File `inductanciaTX_TX10_svg-tex.pdf_tex' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.183 ...extwidth]{Figuras/inductanciaTX_TX10.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf_tex'
-although `Figuras/inductanciaTX_TX10.svg' was found.
-
-
-LaTeX Warning: Reference `fig:M' on page 3 undefined on input line 193.
-
-
-Package svg Warning: You didn't enable `shell escape' (or `write18')
-(svg)                so it wasn't possible to launch the Inkscape export
-(svg)                for `Figuras/inductanciaMutua.svg' on input line 196.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:196: Package svg Error: File `inductanciaMutua_svg-tex.pdf' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.196 ...\textwidth]{Figuras/inductanciaMutua.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaMutua_svg-tex.pdf'
-although `Figuras/inductanciaMutua.svg' was found.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:196: Package svg Error: File `inductanciaMutua_svg-tex.pdf_tex' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.196 ...\textwidth]{Figuras/inductanciaMutua.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaMutua_svg-tex.pdf_tex'
-although `Figuras/inductanciaMutua.svg' was found.
-
-
-LaTeX Warning: Reference `fig:factorAcomp' on page 3 undefined on input line 201.
-
-
-LaTeX Warning: Citation `Budhia2013' on page 3 undefined on input line 201.
-
-<Figuras/factorAcomp.pdf, id=51, 666.48877pt x 410.53342pt>
+Package svg Info: Last page of `./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf' is 1 on input line 175.
+ (svg-inkscape/inductanciaRX_RX10_svg-tex.pdf_tex
+<./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf, id=126, page=1, 666.99065pt x 411.03487pt>
+File: ./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf Graphic file (type pdf)
+<use ./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf, page 1>
+Package pdftex.def Info: ./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf , page1 used on input line 56.
+(pdftex.def)             Requested size: 206.39685pt x 127.18742pt.
+)
+Package svg Info: Last page of `./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf' is 1 on input line 183.
+ (svg-inkscape/inductanciaTX_TX10_svg-tex.pdf_tex
+<./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf, id=128, page=1, 666.99065pt x 411.03487pt>
+File: ./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf Graphic file (type pdf)
+<use ./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf, page 1>
+Package pdftex.def Info: ./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf , page1 used on input line 56.
+(pdftex.def)             Requested size: 206.39685pt x 127.18742pt.
+)
+Package svg Info: Last page of `./svg-inkscape/inductanciaMutua_svg-tex.pdf' is 1 on input line 196.
+ (svg-inkscape/inductanciaMutua_svg-tex.pdf_tex
+<./svg-inkscape/inductanciaMutua_svg-tex.pdf, id=131, page=1, 666.99065pt x 411.03487pt>
+File: ./svg-inkscape/inductanciaMutua_svg-tex.pdf Graphic file (type pdf)
+<use ./svg-inkscape/inductanciaMutua_svg-tex.pdf, page 1>
+Package pdftex.def Info: ./svg-inkscape/inductanciaMutua_svg-tex.pdf , page1 used on input line 56.
+(pdftex.def)             Requested size: 206.39685pt x 127.18742pt.
+)
+<Figuras/factorAcomp.pdf, id=134, 666.48877pt x 410.53342pt>
 File: Figuras/factorAcomp.pdf Graphic file (type pdf)
 <use Figuras/factorAcomp.pdf>
 Package pdftex.def Info: Figuras/factorAcomp.pdf  used on input line 204.
 (pdftex.def)             Requested size: 206.39685pt x 127.13249pt.
+Package svg Info: Last page of `./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf' is 1 on input line 215.
+ (svg-inkscape/inductanciaL_RX3D_svg-tex.pdf_tex
+<./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf, id=137, page=1, 666.99065pt x 411.03487pt>
+File: ./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf Graphic file (type pdf)
+<use ./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf, page 1>
+Package pdftex.def Info: ./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf , page1 used on input line 56.
+(pdftex.def)             Requested size: 247.6778pt x 152.63243pt.
+)
+Package svg Info: Last page of `./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf' is 1 on input line 223.
+ (svg-inkscape/inductanciaL_TX3D_svg-tex.pdf_tex
+<./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf, id=139, page=1, 666.99065pt x 411.03487pt>
+File: ./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf Graphic file (type pdf)
+<use ./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf, page 1>
+Package pdftex.def Info: ./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf , page1 used on input line 56.
+(pdftex.def)             Requested size: 247.6778pt x 152.63243pt.
+)
+Package svg Info: Last page of `./svg-inkscape/inductanciaMutua3D_svg-tex.pdf' is 1 on input line 235.
+ (svg-inkscape/inductanciaMutua3D_svg-tex.pdf_tex
+<./svg-inkscape/inductanciaMutua3D_svg-tex.pdf, id=144, page=1, 666.99065pt x 411.03487pt>
+File: ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf Graphic file (type pdf)
+<use ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf, page 1>
+Package pdftex.def Info: ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf , page1 used on input line 56.
+(pdftex.def)             Requested size: 247.6778pt x 152.63243pt.
+) [3 <./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf> <./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf
 
-LaTeX Warning: Reference `fig:TXRX3D' on page 3 undefined on input line 209.
+pdfTeX warning: pdflatex (file ./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
+> <./svg-inkscape/inductanciaMutua_svg-tex.pdf
 
+pdfTeX warning: pdflatex (file ./svg-inkscape/inductanciaMutua_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
+> <./Figuras/factorAcomp.pdf
 
-Package svg Warning: You didn't enable `shell escape' (or `write18')
-(svg)                so it wasn't possible to launch the Inkscape export
-(svg)                for `Figuras/inductanciaL_RX3D.svg' on input line 215.
+pdfTeX warning: pdflatex (file ./Figuras/factorAcomp.pdf): PDF inclusion: multiple pdfs with page group included in a single page
+>]
+Package svg Info: Last page of `./svg-inkscape/factorAcopl3D_svg-tex.pdf' is 1 on input line 243.
+ (svg-inkscape/factorAcopl3D_svg-tex.pdf_tex
+<./svg-inkscape/factorAcopl3D_svg-tex.pdf, id=163, page=1, 666.99065pt x 411.03487pt>
+File: ./svg-inkscape/factorAcopl3D_svg-tex.pdf Graphic file (type pdf)
+<use ./svg-inkscape/factorAcopl3D_svg-tex.pdf, page 1>
+Package pdftex.def Info: ./svg-inkscape/factorAcopl3D_svg-tex.pdf , page1 used on input line 56.
+(pdftex.def)             Requested size: 247.6778pt x 152.63243pt.
+) (ALL_xx-TIE-xxxx.bbl [4 <./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf> <./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf
 
+pdfTeX warning: pdflatex (file ./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
+> <./svg-inkscape/inductanciaMutua3D_svg-tex.pdf
 
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:215: Package svg Error: File `inductanciaL_RX3D_svg-tex.pdf' is missing.
+pdfTeX warning: pdflatex (file ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
+> <./svg-inkscape/factorAcopl3D_svg-tex.pdf
 
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.215 ...textwidth]{Figuras/inductanciaL_RX3D.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf'
-although `Figuras/inductanciaL_RX3D.svg' was found.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:215: Package svg Error: File `inductanciaL_RX3D_svg-tex.pdf_tex' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.215 ...textwidth]{Figuras/inductanciaL_RX3D.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf_tex'
-although `Figuras/inductanciaL_RX3D.svg' was found.
-
-
-Package svg Warning: You didn't enable `shell escape' (or `write18')
-(svg)                so it wasn't possible to launch the Inkscape export
-(svg)                for `Figuras/inductanciaL_TX3D.svg' on input line 223.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:223: Package svg Error: File `inductanciaL_TX3D_svg-tex.pdf' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.223 ...textwidth]{Figuras/inductanciaL_TX3D.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf'
-although `Figuras/inductanciaL_TX3D.svg' was found.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:223: Package svg Error: File `inductanciaL_TX3D_svg-tex.pdf_tex' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.223 ...textwidth]{Figuras/inductanciaL_TX3D.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf_tex'
-although `Figuras/inductanciaL_TX3D.svg' was found.
-
-
-LaTeX Warning: Reference `fig:M3D' on page 3 undefined on input line 232.
-
-
-LaTeX Warning: Citation `Aditya2017' on page 3 undefined on input line 232.
-
-
-LaTeX Warning: Citation `Budhia2013' on page 3 undefined on input line 232.
-
-
-Package svg Warning: You didn't enable `shell escape' (or `write18')
-(svg)                so it wasn't possible to launch the Inkscape export
-(svg)                for `Figuras/inductanciaMutua3D.svg' on input line 235.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:235: Package svg Error: File `inductanciaMutua3D_svg-tex.pdf' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.235 ...extwidth]{Figuras/inductanciaMutua3D.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaMutua3D_svg-tex.pdf'
-although `Figuras/inductanciaMutua3D.svg' was found.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:235: Package svg Error: File `inductanciaMutua3D_svg-tex.pdf_tex' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.235 ...extwidth]{Figuras/inductanciaMutua3D.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/inductanciaMutua3D_svg-tex.pdf_tex'
-although `Figuras/inductanciaMutua3D.svg' was found.
-
-[3 <./Figuras/factorAcomp.pdf>]
-
-LaTeX Warning: Citation `Budhia2013' on page 4 undefined on input line 240.
-
-
-LaTeX Warning: Reference `fig:k3D' on page 4 undefined on input line 240.
-
-
-Package svg Warning: You didn't enable `shell escape' (or `write18')
-(svg)                so it wasn't possible to launch the Inkscape export
-(svg)                for `Figuras/factorAcopl3D.svg' on input line 243.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:243: Package svg Error: File `factorAcopl3D_svg-tex.pdf' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.243 ....48\textwidth]{Figuras/factorAcopl3D.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/factorAcopl3D_svg-tex.pdf'
-although `Figuras/factorAcopl3D.svg' was found.
-
-
-c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex:243: Package svg Error: File `factorAcopl3D_svg-tex.pdf_tex' is missing.
-
-See the svg package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.243 ....48\textwidth]{Figuras/factorAcopl3D.svg}
-                                                  
-Did you run the export with Inkscape? There's no file
-`./svg-inkscape/factorAcopl3D_svg-tex.pdf_tex'
-although `Figuras/factorAcopl3D.svg' was found.
-
-No file ALL_xx-TIE-xxxx.bbl.
-[4
+pdfTeX warning: pdflatex (file ./svg-inkscape/factorAcopl3D_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
+>]) [5
 
 ] (ALL_xx-TIE-xxxx.aux
 LaTeX Info: Redefining \. on input line 26.
@@ -1074,34 +835,21 @@ LaTeX Info: Redefining \% on input line 26.
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `ALL_xx-TIE-xxxx.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `ALL_xx-TIE-xxxx.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  606B95A8BE43BC4FD190A638753BC176;1854.
+Package rerunfilecheck Info: File `ALL_xx-TIE-xxxx.out' has not changed.
+(rerunfilecheck)             Checksum: 3BBB238C2615B69F7A8DC17D3BAD1DF1;1955.
  ) 
 Here is how much of TeX's memory you used:
- 20901 strings out of 467870
- 421920 string characters out of 5417870
- 851048 words of memory out of 5000000
- 49423 multiletter control sequences out of 15000+600000
- 680639 words of font info for 129 fonts, out of 8000000 for 9000
+ 21142 strings out of 467870
+ 429184 string characters out of 5417870
+ 853529 words of memory out of 5000000
+ 49605 multiletter control sequences out of 15000+600000
+ 681775 words of font info for 130 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 94i,14n,131p,1214b,1151s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 94i,14n,131p,1207b,1224s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on ALL_xx-TIE-xxxx.pdf (4 pages, 286413 bytes).
+Output written on ALL_xx-TIE-xxxx.pdf (5 pages, 698483 bytes).
 PDF statistics:
- 161 PDF objects out of 1000 (max. 8388607)
- 28 named destinations out of 1000 (max. 500000)
- 23 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 281 PDF objects out of 1000 (max. 8388607)
+ 45 named destinations out of 1000 (max. 500000)
+ 173 words of extra memory for PDF output out of 10000 (max. 10000000)
 
