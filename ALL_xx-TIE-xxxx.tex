@@ -27,7 +27,7 @@
 \usepackage{subcaption}
 
 \begin{document}
-\title{Análisis mediante elementos finitos de un acoplador planar no polarizado cuadrado con blindaje pasivo bicapa}
+\title{Caracterización por elementos finitos de un acoplador planar cuadrado con blindaje pasivo para transferencia de potencia inductiva a 85 kHz}
 
 \author{
 	\vskip 1em
@@ -70,7 +70,7 @@ Acoplador magnético planar, blindaje pasivo, COMSOL Multiphysics, desalineamien
 
 Un acoplador inductivo planar convencional consta de tres capas funcionales: un devanado conductor, un concentrador de flujo magnético y un plano de blindaje metálico \cite{Budhia2011Circular, Mohamed2019PassiveShield}. El devanado conductor se configura como una espiral plana con esquinas redondeadas que mitiga la concentración de corriente  y reduce la resistencia a alta frecuencia \cite{Bosshard2015Optimization}. Bajo la bobina,  un concentrador de flujo fabricado con bloques o placas de ferrita de alta permeabilidad guía el campo magnético y reduce la reluctancia del circuito \cite{Buchmeier2021, Mohamed2018}. Finalmente, el plano posterior de blindaje metálico está destinado a mitigar las interferencias electromagnéticas y cumplir con los estándares de seguridad radiológica \cite{Gao2022, Jayalath2022}.
 
-Las geometrías de los acopladores magnéticos se clasifican en tres grandes grupos según la distribución de las líneas de flujo magnético y el número de bobinas independientes que emplean. En primer lugar, las \textbf{geometrías no polarizadas} (circulares o rectangulares) generan un único polo magnético perpendicular a la superficie del acoplador \cite{Budhia2011Circular,Bosshard2016}. En segundo lugar, las \textbf{geometrías polarizadas} crean dos polos magnéticos opuestos en la misma cara del acoplador, destacando las topologías \emph{flux-pipe} \cite{Buhdia2010} y \emph{Double-D} (DD) \cite{Budhia2013}. Finalmente, las \textbf{topologías multibobina desacopladas} combinan dos o más bobinas superpuestas magnéticamente desacopladas entre sí; esto permite captar tanto la componente vertical como la horizontal del flujo magnético, como ocurre en las configuraciones \emph{Double-D Quadrature} (DDQ) \cite{Budhia2013}, \emph{Bipolar Pad} (BPP) \cite{Zaheer2014} y \emph{Tripolar Pad} (TPP) \cite{kim2017}.
+Las geometrías de los acopladores magnéticos se clasifican en tres grandes grupos según la distribución de las líneas de flujo magnético y el número de bobinas independientes que emplean. En primer lugar, las geometrías no polarizadas (circulares o rectangulares) generan un único polo magnético perpendicular a la superficie del acoplador \cite{Budhia2011Circular,Bosshard2016}. En segundo lugar, las geometrías polarizadas crean dos polos magnéticos opuestos en la misma cara del acoplador, destacando las topologías \emph{flux-pipe} \cite{Buhdia2010} y \emph{Double-D} (DD) \cite{Budhia2013}. Finalmente, las topologías multibobina desacopladas combinan dos o más bobinas superpuestas magnéticamente desacopladas entre sí; esto permite captar tanto la componente vertical como la horizontal del flujo magnético, como ocurre en las configuraciones \emph{Double-D Quadrature} (DDQ) \cite{Budhia2013}, \emph{Bipolar Pad} (BPP) \cite{Zaheer2014} y \emph{Tripolar Pad} (TPP) \cite{kim2017}.
 
 En este estudio se adopta una topología planar no polarizada de geometría cuadrada con esquinas redondeadas. Esta configuración ofrece un compromiso entre simplicidad, bajo coste y una notable tolerancia a desalineamientos en comparación con las geometrías circulares puras \cite{Bosshard2015Optimization}.
 
@@ -164,7 +164,7 @@ Las secuencias de simulación programadas fueron las siguientes:
     \item \textbf{Barrido de desalineamiento lateral ($d_x$ y $d_y$):} Se evalúa el plano $XY$ mediante un barrido bidimensional anidado (malla de puntos $d_x \times d_y$), variando de forma independiente ambos desplazamientos en el rango de $-200\text{ mm}$ a $+200\text{ mm}$ con un incremento de $40\text{ mm}$ en cada eje, con una $d_z$ de 50~mm.
 \end{itemize}
 
-\section{Resultados}
+\section{Resultados de simulación}
 \subsection{Variación de la distancia en el eje Z}
 En el barrido paramétrico a lo largo del eje $z$, la Figura~\ref{fig:TXRX} muestra la evolución de las inductancias propias del transmisor y del receptor. Se observa que ambas disminuyen conforme aumenta la separación vertical y tienden asintóticamente a un valor constante, correspondiente a la autoinductancia del acoplador aislado, ya que la influencia de la ferrita del acoplador opuesto, que a distancias pequeñas reduce la reluctancia del camino magnético y aumenta la autoinductancia, se atenúa al crecer el entrehierro. Asimismo, cabe destacar que ambas curvas se superponen de manera exacta dada la simetría geométrica del acoplador.
 \begin{figure}[htbp]
@@ -245,16 +245,9 @@ Considerando este fenómeno se puede delimitar la región operativa del sistema.
   \label{fig:k3D}
 \end{figure}
 \section{Conclusiones}
-En este trabajo se ha caracterizado electromagnéticamente, mediante FEM tridimensional, un acoplador inductivo planar cuadrado no polarizado con blindaje bicapa a 85~kHz. Las principales conclusiones son:
-
-\begin{itemize}
-    \item \textbf{Plataforma automatizada:} La integración de MATLAB y COMSOL permite generar, simular y procesar los barridos paramétricos tridimensionales y extraer las inductancias propias y mutua sin intervención manual.
-    \item \textbf{Separación vertical ($d_z$):} La inductancia mutua decae de forma aproximadamente exponencial al aumentar el entrehierro, mientras que las autoinductancias tienden al valor del acoplador aislado. Con el criterio $k \ge 0{,}15$, el acoplador es operativo hasta aproximadamente 175~mm.
-    \item \textbf{Desalineamiento lateral ($d_x, d_y$):} Para $d_z = 50$~mm, el sistema mantiene $k \ge 0{,}15$ hasta desplazamientos de aproximadamente 140~mm. Superado el límite de solapamiento principal, el flujo de retorno iguala y supera al flujo principal, de modo que $M$ se anula y cambia de signo.
-\end{itemize}
+En este trabajo se ha caracterizado electromagnéticamente, mediante FEM tridimensional, un acoplador inductivo planar cuadrado no polarizado con blindaje bicapa a 85~kHz. La integración de MATLAB y COMSOL permite generar, simular y procesar los barridos paramétricos tridimensionales y extraer las inductancias propias y mutua sin intervención manual. En cuanto a la separación vertical ($d_z$), la inductancia mutua decae de forma aproximadamente exponencial al aumentar el entrehierro, mientras que las autoinductancias tienden al valor del acoplador aislado; con el criterio $k \ge 0{,}15$, el acoplador es operativo hasta aproximadamente 175~mm. Respecto al desalineamiento lateral ($d_x, d_y$), para $d_z = 50$~mm el sistema mantiene $k \ge 0{,}15$ hasta desplazamientos de aproximadamente 140~mm; superado el límite de solapamiento principal, el flujo de retorno iguala y supera al flujo principal, de modo que $M$ se anula y cambia de signo.
 
 Estos resultados delimitan la región de operación del acoplador frente a la altura y al desalineamiento, y la plataforma desarrollada es aplicable al análisis y diseño de sistemas IPT. Como trabajo futuro se plantea el análisis de la resistencia equivalente y de las pérdidas, y el estudio de la saturación de la ferrita.
-
 \bibliographystyle{IEEEtran}
 \bibliography{Bibliography/BIB_xx-TIE-xxxx}
 \end{document}

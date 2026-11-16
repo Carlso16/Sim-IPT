@@ -1,17 +1,17 @@
 # Fdb version 4
-["bibtex ALL_xx-TIE-xxxx"] 1794825293.26556 "ALL_xx-TIE-xxxx.aux" "ALL_xx-TIE-xxxx.bbl" "ALL_xx-TIE-xxxx" 1794825301.58985 0
+["bibtex ALL_xx-TIE-xxxx"] 1794826710.21471 "ALL_xx-TIE-xxxx.aux" "ALL_xx-TIE-xxxx.bbl" "ALL_xx-TIE-xxxx" 1794826730.75986 0
   "./Bibliography/BIB_xx-TIE-xxxx.bib" 1794753156 7316 34c12054f92aac50d38aef32856bfc82 ""
-  "ALL_xx-TIE-xxxx.aux" 1794825299 4436 85f8be882609f1be2519e442af9f6e65 "pdflatex"
+  "ALL_xx-TIE-xxxx.aux" 1794826725 4451 c8fba61c9b335c2b60d8e5ae0a5793ac "pdflatex"
   "C:/Users/Carlos/AppData/Local/Programs/MiKTeX/bibtex/bst/ieeetran/IEEEtran.bst" 1440622569 57748 7c8250ecf02814ce6ddc0cdbb63df1dd ""
   (generated)
   "ALL_xx-TIE-xxxx.bbl"
   "ALL_xx-TIE-xxxx.blg"
   (rewritten before read)
-["pdflatex"] 1794825293.89578 "c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex" "ALL_xx-TIE-xxxx.pdf" "ALL_xx-TIE-xxxx" 1794825301.59234 0
-  "ALL_xx-TIE-xxxx.aux" 1794825299 4436 85f8be882609f1be2519e442af9f6e65 "pdflatex"
-  "ALL_xx-TIE-xxxx.bbl" 1794825293 4995 cf2761b0e6e03ff03ea669652fb31eb4 "bibtex ALL_xx-TIE-xxxx"
-  "ALL_xx-TIE-xxxx.out" 1794825299 1955 3bbb238c2615b69f7a8dc17d3bad1df1 "pdflatex"
-  "ALL_xx-TIE-xxxx.tex" 1794753156 20618 11a39715f3f6eb4f0dfe60d94ebc0716 ""
+["pdflatex"] 1794826711.14807 "c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex" "ALL_xx-TIE-xxxx.pdf" "ALL_xx-TIE-xxxx" 1794826730.76308 0
+  "ALL_xx-TIE-xxxx.aux" 1794826725 4451 c8fba61c9b335c2b60d8e5ae0a5793ac "pdflatex"
+  "ALL_xx-TIE-xxxx.bbl" 1794826710 4995 cf2761b0e6e03ff03ea669652fb31eb4 "bibtex ALL_xx-TIE-xxxx"
+  "ALL_xx-TIE-xxxx.out" 1794826725 2034 a7be7fe9ddd94692dbd59fd72cec99e6 "pdflatex"
+  "ALL_xx-TIE-xxxx.tex" 1794826700 20515 e550053acb499a447660aaefc4a4aa8b ""
   "C:/Users/Carlos/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794825230 82507 a9eef8696c92627b87e9975edea03b2a ""
   "C:/Users/Carlos/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1794757750 13334013 4396c0386b5022d66b1328bcc94b6fef ""
   "C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -197,7 +197,7 @@
   "Figuras/inductanciaRX_RX10.svg" 1794753156 51901 ae52db1d0435b7d3d70e706255e4b7e8 ""
   "Figuras/inductanciaTX_TX10.svg" 1794753156 51595 b49002ec33fc31e491058702e598b890 ""
   "IEEEtranTIE.cls" 1794753156 281860 00c176615327a50491f1ec9d2446b301 ""
-  "c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex" 1794753156 20618 11a39715f3f6eb4f0dfe60d94ebc0716 ""
+  "c:/Users/Carlos/Documents/GitHub/Sim-IPT/ALL_xx-TIE-xxxx.tex" 1794826700 20515 e550053acb499a447660aaefc4a4aa8b ""
   "svg-inkscape/factorAcopl3D_svg-tex.pdf" 1794825289 90799 e9b81f717d13de8d797f187447510c8d ""
   "svg-inkscape/factorAcopl3D_svg-tex.pdf_tex" 1794825289 2095 c8feccd15bc77f0f7864705d1a85aad4 ""
   "svg-inkscape/inductanciaL_RX3D_svg-tex.pdf" 1794825264 84530 b7454ec0651248b79bd91da81cb732df ""
