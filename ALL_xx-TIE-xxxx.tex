@@ -27,7 +27,7 @@
 \usepackage{subcaption}
 
 \begin{document}
-\title{Caracterización por elementos finitos de un acoplador planar cuadrado con blindaje pasivo para transferencia de potencia inductiva a 85 kHz}
+\title{Caracterización por elementos finitos de un acoplador planar cuadrado con blindaje pasivo para transferencia de potencia inductiva}
 
 \author{
 	\vskip 1em
@@ -49,7 +49,7 @@
 \maketitle
 	
 \begin{abstract}
-Este artículo presenta el modelado tridimensional por elementos finitos (FEM) y la caracterización paramétrica de un acoplador inductivo planar cuadrado con esquinas redondeadas y blindaje pasivo bicapa (ferrita-aluminio) para transferencia de potencia inductiva (IPT) a 85~kHz. Mediante una plataforma automatizada en MATLAB y COMSOL Multiphysics, se evalúan las inductancias propias, la inductancia mutua ($M$) y el factor de acoplamiento ($k$) frente a variaciones de separación vertical ($d_z$) y desalineamiento lateral ($d_x, d_y$). Los resultados muestran una disminución progresiva del acoplamiento con la altura y evidencian el punto nulo e inversión de flujo ($M \le 0$) ante grandes desplazamientos laterales. Considerando un umbral mínimo viable de $k = 0{,}15$, el diseño permite operar hasta 175~mm de separación vertical y tolera desalineamientos laterales de hasta 140~mm (a $d_z = 50$~mm).\end{abstract}
+Este artículo presenta el modelado tridimensional por elementos finitos (FEM) y la caracterización paramétrica de un acoplador inductivo planar cuadrado con esquinas redondeadas y blindaje pasivo ferrita-aluminio para transferencia de potencia inductiva (IPT) a 85~kHz. Mediante una plataforma automatizada en MATLAB y COMSOL Multiphysics, se evalúan las inductancias propias, la inductancia mutua (M) y el factor de acoplamiento (k) frente a variaciones de separación vertical (d\textsubscript{z}) y desalineamiento lateral (d\textsubscript{x}, d\textsubscript{y}). Los resultados muestran una disminución progresiva del acoplamiento con la altura y evidencian el punto nulo e inversión de flujo (M $\le$ 0) ante grandes desplazamientos laterales. Considerando un umbral mínimo viable de k = 0,15, el diseño permite operar hasta 175~mm de separación vertical y tolera desalineamientos laterales de hasta 140~mm (a d\textsubscript{z} = 50~mm).\end{abstract}
 
 
 \begin{IEEEkeywords}
@@ -78,7 +78,7 @@ A pesar de las ventajas de los acopladores cuadrados, el análisis de estos sist
 
 En este artículo se presenta el modelado electromagnético tridimensional y la caracterización paramétrica de un acoplador inductivo planar mediante una plataforma de simulación automatizada desarrollada en MATLAB y COMSOL Multiphysics. La metodología permite generar de forma secuencial la geometría, ejecutar las simulaciones FEM y extraer los parámetros mediante dos barridos: el primero de ellos en altura y el segundo en desplazamientos laterales.
 
-\section{Metodología}
+\section{Modelo y simulacion}
 \subsection{Geometría del acoplador y materiales}
 El sistema se compone de dos bases magnéticas idénticas, una transmisora (TX) y otra receptora (RX). Cada base está formada por un devanado plano cuadrado con esquinas redondeadas, una placa concentradora de ferrita y un blindaje de aluminio. Las dimensiones geométricas y las propiedades de los materiales utilizados en la simulación se detallan en la Tabla \ref{tab:parametros_ipt}.
 
@@ -141,52 +141,26 @@ La estructura tridimensional del devanado y la disposición de las capas de ferr
 \end{figure}
 
 \subsection{Automatización y Barridos Paramétricos en MATLAB}
-Para evaluar la respuesta electromagnética del acoplador ante múltiples posiciones sin necesidad de intervención manual, el modelo desarrollado en COMSOL se exportó como un script ejecutable de MATLAB (\texttt{.m}). Con este archivo, se estructuró una función parametrizada (\texttt{crea\_Pr\_TX\_RX(PARAM)}), gestionada con un flujo compuesto en cuatro algoritmos principales:
-\begin{enumerate}
-    \item \texttt{genera\_modelos()}: Construye de manera secuencial las estructuras geométricas y asigna las condiciones físicas en archivos de modelo \texttt{.mph} a partir de las variables de entrada ($\text{PARAM.d}_x$, $\text{PARAM.d}_y$, $\text{PARAM.d}_z$, $I_{TX}$, $I_{RX}$).
-    \item \texttt{simula\_modelos()}: Invoca al solucionador numérico de COMSOL para cada modelo generado y almacena las soluciones calculadas.
-    \item \texttt{lee\_modelos()}: Extrae las variables globales de interés, tales como las inductancias propias ($L_{TX}, L_{RX}$) y la inductancia mutua ($M$).
-    \item \texttt{dibuja\_datos()}: Procesa los datos guardados y genera las curvas de comportamiento del sistema.
-\end{enumerate}
+Para evaluar la respuesta electromagnética del acoplador ante múltiples posiciones sin necesidad de intervención manual, el modelo desarrollado en COMSOL se exportó como un script ejecutable de MATLAB (\texttt{.m}), a partir del cual se estructuró una función parametrizada. El flujo de trabajo se organiza en cuatro etapas. En primer lugar, una función construye de manera secuencial la geometría y asigna las condiciones físicas, generando un archivo de modelo (\texttt{.mph}) para cada combinación de las variables de entrada ($d_x$, $d_y$, $d_z$, $I_{TX}$ e $I_{RX}$). A continuación, otra función invoca al solucionador numérico de COMSOL para cada modelo generado y almacena las soluciones calculadas. Después, una tercera función extrae las variables globales de interés, tales como las inductancias propias ($L_{TX}$, $L_{RX}$) y la inductancia mutua ($M$). Por último, una cuarta función procesa los datos guardados y genera las curvas de comportamiento del sistema.
 
 \subsubsection*{Estrategia de Barridos Paramétricos}
 
-Se han programado dos planes de simulación con el objetivo de caracterizar electromagnéticamente el acoplador. En primer lugar, se ejecutaron los barridos fijando las corrientes en $I_{TX} = 0\text{ A}$ e $I_{RX} = 10\text{ A}$. Seguidamente, se realizaron los barridos análogos para el caso inverso ($I_{TX} = 10\text{ A}$ e $I_{RX} = 0\text{ A}$), permitiendo evaluar las inductancias propias ($L_{TX}, L_{RX}$), la inductancia mutua ($M$), y el factor de acoplamiento ($k$), tal y como muestra la ecuación~\eqref{eq:coef_acoplamiento}.
+Con el objetivo de caracterizar electromagnéticamente el acoplador, cada posición se simula con dos excitaciones: en primer lugar, con las corrientes fijadas en $I_{TX} = 0\text{ A}$ e $I_{RX} = 10\text{ A}$ y, seguidamente, en el caso inverso ($I_{TX} = 10\text{ A}$ e $I_{RX} = 0\text{ A}$), de modo que en cada caso solo una de las bobinas está excitada. A partir de ambos casos se evalúan las inductancias propias ($L_{TX}$, $L_{RX}$), la inductancia mutua ($M$) y el factor de acoplamiento ($k$), tal y como muestra la ecuación~\eqref{eq:coef_acoplamiento}.
 \begin{equation}
     k = \frac{|M|}{\sqrt{L_{TX} L_{RX}}}
     \label{eq:coef_acoplamiento}
 \end{equation}
 Dado que $k$ se calcula con el valor absoluto de $M$, no distingue el signo de la inductancia mutua; por ello, la inversión de flujo se analiza directamente sobre $M$.
 
-Las secuencias de simulación programadas fueron las siguientes:
-\begin{itemize}
-    \item \textbf{Barrido en separación vertical ($d_z$):} Se evalúa la respuesta del sistema variando la distancia vertical $d_z$ entre los planos de las bobinas de TX y RX en un rango de $10\text{ mm}$ a $300\text{ mm}$ con un paso de $10\text{ mm}$ con receptor y emisor alineados.
-    \item \textbf{Barrido de desalineamiento lateral ($d_x$ y $d_y$):} Se evalúa el plano $XY$ mediante un barrido bidimensional anidado (malla de puntos $d_x \times d_y$), variando de forma independiente ambos desplazamientos en el rango de $-200\text{ mm}$ a $+200\text{ mm}$ con un incremento de $40\text{ mm}$ en cada eje, con una $d_z$ de 50~mm.
-\end{itemize}
+Ambas excitaciones se aplican en dos barridos geométricos. El primero es un barrido en separación vertical ($d_z$), en el que se varía la distancia vertical $d_z$ entre los planos de las bobinas de TX y RX desde $10\text{ mm}$ hasta $300\text{ mm}$ con un paso de $10\text{ mm}$ (30 posiciones), manteniendo el receptor y el emisor alineados ($d_x = d_y = 0$). El segundo es un barrido de desalineamiento lateral ($d_x$ y $d_y$), que evalúa el plano $XY$ mediante un barrido bidimensional anidado (malla de puntos $d_x \times d_y$) en el que ambos desplazamientos varían de forma independiente entre $-200\text{ mm}$ y $+200\text{ mm}$ con un incremento de $40\text{ mm}$ en cada eje (11 valores por eje y 121 posiciones en total), con una separación vertical fija de $d_z = 50\text{ mm}$.
 
 \section{Resultados de simulación}
-\subsection{Variación de la distancia en el eje Z}
+\subsection{Variación de la distancia en el eje \texorpdfstring{$z$}{z}}
 En el barrido paramétrico a lo largo del eje $z$, la Figura~\ref{fig:TXRX} muestra la evolución de las inductancias propias del transmisor y del receptor. Se observa que ambas disminuyen conforme aumenta la separación vertical y tienden asintóticamente a un valor constante, correspondiente a la autoinductancia del acoplador aislado, ya que la influencia de la ferrita del acoplador opuesto, que a distancias pequeñas reduce la reluctancia del camino magnético y aumenta la autoinductancia, se atenúa al crecer el entrehierro. Asimismo, cabe destacar que ambas curvas se superponen de manera exacta dada la simetría geométrica del acoplador.
 \begin{figure}[htbp]
   \centering
-  % --- Subfigura (a) ---
-  \begin{subfigure}[b]{0.4\textwidth}
-    \centering
-    \includesvg[width=\textwidth]{Figuras/inductanciaRX_RX10.svg}
-    \caption{Receptor.}
-    \label{fig:TXRX_a}
-  \end{subfigure}
-  \hfill % Espacio horizontal automático entre las dos imágenes
-  % --- Subfigura (b) ---
-  \begin{subfigure}[b]{0.4\textwidth}
-    \centering
-    \includesvg[width=\textwidth]{Figuras/inductanciaTX_TX10.svg}
-    \caption{Transmisor.}
-    \label{fig:TXRX_b}
-  \end{subfigure}
-  
-  % --- Título y etiqueta global ---
-  \caption[]{Autoinductancia frente a la distancia entre bobinas en el eje z.}
+  \includesvg[width=0.4\textwidth]{Figuras/inductancia10.svg}
+  \caption[]{Autoinductancia frente a la distancia entre bobinas en el eje $z$.}
   \label{fig:TXRX}
 \end{figure}
 \FloatBarrier
@@ -194,7 +168,7 @@ Por su parte, la inductancia mutua (Figura~\ref{fig:M}) también experimenta un 
 \begin{figure}[htbp]
   \centering
   \includesvg[width=0.4\textwidth]{Figuras/inductanciaMutua.svg}
-  \caption[]{Inductancia mutua frente a la distancia entre bobinas en el eje z.}
+  \caption[]{Inductancia mutua frente a la distancia entre bobinas en el eje $z$.}
   \label{fig:M}
 \end{figure}
 
@@ -202,11 +176,20 @@ Al analizar el coeficiente de acoplamiento $k$ (Figura~\ref{fig:factorAcomp}), s
 \begin{figure}[htbp]
   \centering
   \includegraphics[width=0.4\textwidth]{Figuras/factorAcomp.pdf}
-  \caption[]{Factor de acoplamiento (k) frente a la distancia entre bobinas en el eje z.}
+  \caption[]{Factor de acoplamiento ($k$) frente a la distancia entre bobinas en el eje $z$.}
   \label{fig:factorAcomp}
 \end{figure}
-\subsection{Variación del desalineamiento en los ejes X e Y}
+\subsection{Variación del desalineamiento en los ejes \texorpdfstring{$x$ e $y$}{x e y}}
 En el barrido transversal a lo largo de los ejes $x$ e $y$ (Figura~\ref{fig:TXRX3D}), se mantiene un comportamiento análogo al caso anterior: las inductancias propias del transmisor y del receptor resultan idénticas debido a la simetría del sistema y disminuyen conforme aumenta el desalineamiento lateral. Esta caída se acentúa en los extremos diagonales (esquinas del dominio barrido), donde el área de solapamiento efectivo entre ambos acopladores es mínima.
+
+Para la inductancia mutua (Figura~\ref{fig:M3D}), los barridos transversales ($x, y$) muestran que su valor disminuye con el desalineamiento lateral hasta anularse ($M = 0$) y volverse negativo para desplazamientos superiores. Según \cite{Aditya2017} y \cite{Budhia2013}, este fenómeno se debe a la cancelación e inversión del flujo magnético concatenado. En condiciones de bajo desalineamiento, el flujo principal que penetra en la bobina secundaria por su cara inferior ($\phi_b$) es mayor que el flujo de retorno que entra en sentido opuesto por su cara superior ($\phi_t$), manteniendo $M > 0$. Al aumentar el desplazamiento lateral hasta el punto nulo, ambas componentes se igualan y cancelan ($\phi_b = \phi_t \Rightarrow M = 0$). Superada esta posición, la bobina receptora queda fuera de la zona de emisión principal y pasa a concatenar únicamente las líneas de flujo de retorno por su cara superior ($\phi_b < \phi_t$); al atravesar la espira en sentido inverso, este flujo da lugar a una inductancia mutua negativa ($M < 0$, según el convenio de signos adoptado) antes de tender asintóticamente a cero. 
+\begin{figure}[htbp]
+  \centering
+  \includesvg[width=0.47\textwidth]{Figuras/inductanciaMutua3D.svg}
+  \caption[]{Inductancia mutua frente al desalineamiento entre bobinas en los ejes $x$ e $y$.}
+  \label{fig:M3D}
+\end{figure}
+
 \begin{figure*}[!t]
   \centering
   % --- Subfigura (a) ---
@@ -226,26 +209,19 @@ En el barrido transversal a lo largo de los ejes $x$ e $y$ (Figura~\ref{fig:TXRX
   \end{subfigure}
   
   % --- Título y etiqueta global ---
-  \caption[]{Autoinductancia frente al desalineamiento entre bobinas en los ejes X e Y.}
+  \caption[]{Autoinductancia frente al desalineamiento entre bobinas en los ejes $x$ e $y$.}
   \label{fig:TXRX3D}
 \end{figure*}
-Para la inductancia mutua (Figura~\ref{fig:M3D}), los barridos transversales ($X, Y$) muestran que su valor disminuye con el desalineamiento lateral hasta anularse ($M = 0$) y volverse negativo para desplazamientos superiores. Según \cite{Aditya2017} y \cite{Budhia2013}, este fenómeno se debe a la cancelación e inversión del flujo magnético concatenado. En condiciones de bajo desalineamiento, el flujo principal que penetra en la bobina secundaria por su cara inferior ($\phi_b$) es mayor que el flujo de retorno que entra en sentido opuesto por su cara superior ($\phi_t$), manteniendo $M > 0$. Al aumentar el desplazamiento lateral hasta el punto nulo, ambas componentes se igualan y cancelan ($\phi_b = \phi_t \Rightarrow M = 0$). Superada esta posición, la bobina receptora queda fuera de la zona de emisión principal y pasa a concatenar únicamente las líneas de flujo de retorno por su cara superior ($\phi_b < \phi_t$); al atravesar la espira en sentido inverso, este flujo da lugar a una inductancia mutua negativa ($M < 0$, según el convenio de signos adoptado) antes de tender asintóticamente a cero. 
-\begin{figure}[htbp]
-  \centering
-  \includesvg[width=0.48\textwidth]{Figuras/inductanciaMutua3D.svg}
-  \caption[]{Inductancia mutua frente al desalineamiento entre bobinas en los ejes X e Y.}
-  \label{fig:M3D}
-\end{figure}
 \FloatBarrier
 Considerando este fenómeno se puede delimitar la región operativa del sistema. Aplicando nuevamente el umbral mínimo de viabilidad de $k = 0{,}15$ establecido en el apartado anterior~\cite{Budhia2013}, el acoplador resulta factible para desalineamientos laterales de hasta aproximadamente $140~\text{mm}$ (Figura~\ref{fig:k3D}).
 \begin{figure}[htbp]
   \centering
   \includesvg[width=0.48\textwidth]{Figuras/factorAcopl3D.svg}
-  \caption[]{Factor de acoplamiento (k) frente al desalineamiento entre bobinas en los ejes X e Y.}
+  \caption[]{Factor de acoplamiento ($k$) frente al desalineamiento entre bobinas en los ejes $x$ e $y$.}
   \label{fig:k3D}
 \end{figure}
 \section{Conclusiones}
-En este trabajo se ha caracterizado electromagnéticamente, mediante FEM tridimensional, un acoplador inductivo planar cuadrado no polarizado con blindaje bicapa a 85~kHz. La integración de MATLAB y COMSOL permite generar, simular y procesar los barridos paramétricos tridimensionales y extraer las inductancias propias y mutua sin intervención manual. En cuanto a la separación vertical ($d_z$), la inductancia mutua decae de forma aproximadamente exponencial al aumentar el entrehierro, mientras que las autoinductancias tienden al valor del acoplador aislado; con el criterio $k \ge 0{,}15$, el acoplador es operativo hasta aproximadamente 175~mm. Respecto al desalineamiento lateral ($d_x, d_y$), para $d_z = 50$~mm el sistema mantiene $k \ge 0{,}15$ hasta desplazamientos de aproximadamente 140~mm; superado el límite de solapamiento principal, el flujo de retorno iguala y supera al flujo principal, de modo que $M$ se anula y cambia de signo.
+En este trabajo se ha caracterizado electromagnéticamente, mediante FEM tridimensional, un acoplador inductivo planar cuadrado no polarizado a 85~kHz. La integración de MATLAB y COMSOL permite generar, simular y procesar los barridos paramétricos tridimensionales y extraer las inductancias propias y mutua sin intervención manual. En cuanto a la separación vertical ($d_z$), la inductancia mutua decae de forma aproximadamente exponencial al aumentar el entrehierro, mientras que las autoinductancias tienden al valor del acoplador aislado; con el criterio $k \ge 0{,}15$, el acoplador es operativo hasta aproximadamente 175~mm. Respecto al desalineamiento lateral ($d_x, d_y$), para $d_z = 50$~mm el sistema mantiene $k \ge 0{,}15$ hasta desplazamientos de aproximadamente 140~mm; superado el límite de solapamiento principal, el flujo de retorno iguala y supera al flujo principal, de modo que $M$ se anula y cambia de signo.
 
 Estos resultados delimitan la región de operación del acoplador frente a la altura y al desalineamiento, y la plataforma desarrollada es aplicable al análisis y diseño de sistemas IPT. Como trabajo futuro se plantea el análisis de la resistencia equivalente y de las pérdidas, y el estudio de la saturación de la ferrita.
 \bibliographystyle{IEEEtran}

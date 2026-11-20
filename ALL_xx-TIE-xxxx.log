@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.15)  16 NOV 2026 11:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.15)  20 NOV 2026 19:30
 entering extended mode
  \write18 enabled.
  file:line:error style messages enabled.
@@ -736,7 +736,7 @@ LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 12
  (C:\Users\Carlos\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
 )
-<Figuras/capas_acoplador.png, id=102, 438.13687pt x 254.45062pt>
+<Figuras/capas_acoplador.png, id=99, 438.13687pt x 254.45062pt>
 File: Figuras/capas_acoplador.png Graphic file (type png)
 <use Figuras/capas_acoplador.png>
 Package pdftex.def Info: Figuras/capas_acoplador.png  used on input line 138.
@@ -746,72 +746,63 @@ Underfull \hbox (badness 10000) in paragraph at lines 143--143
  []\OT1/phv/m/sl/10 . Au-to-ma-ti-za-ci[]on y Ba-rri-dos Pa-ram[]etri-cos en
  []
 
-[2 <./Figuras/capas_acoplador.png>]
-Package svg Info: Last page of `./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf' is 1 on input line 175.
- (svg-inkscape/inductanciaRX_RX10_svg-tex.pdf_tex
-<./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf, id=126, page=1, 666.99065pt x 411.03487pt>
-File: ./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf Graphic file (type pdf)
-<use ./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf, page 1>
-Package pdftex.def Info: ./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf , page1 used on input line 56.
-(pdftex.def)             Requested size: 206.39685pt x 127.18742pt.
-)
-Package svg Info: Last page of `./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf' is 1 on input line 183.
- (svg-inkscape/inductanciaTX_TX10_svg-tex.pdf_tex
-<./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf, id=128, page=1, 666.99065pt x 411.03487pt>
-File: ./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf Graphic file (type pdf)
-<use ./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf, page 1>
-Package pdftex.def Info: ./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf , page1 used on input line 56.
-(pdftex.def)             Requested size: 206.39685pt x 127.18742pt.
-)
-Package svg Info: Last page of `./svg-inkscape/inductanciaMutua_svg-tex.pdf' is 1 on input line 196.
+Package svg Info: Last page of `./svg-inkscape/inductancia10_svg-tex.pdf' is 1 on input line 162.
+(svg-inkscape/inductancia10_svg-tex.pdf_tex
+<./svg-inkscape/inductancia10_svg-tex.pdf, id=104, page=1, 667.16519pt x 410.79724pt>
+File: ./svg-inkscape/inductancia10_svg-tex.pdf Graphic file (type pdf)
+<use ./svg-inkscape/inductancia10_svg-tex.pdf, page 1>
+Package pdftex.def Info: ./svg-inkscape/inductancia10_svg-tex.pdf , page1 used on input line 56.
+(pdftex.def)             Requested size: 206.39685pt x 127.08255pt.
+) [2 <./Figuras/capas_acoplador.png>]
+Package svg Info: Last page of `./svg-inkscape/inductanciaMutua_svg-tex.pdf' is 1 on input line 170.
  (svg-inkscape/inductanciaMutua_svg-tex.pdf_tex
-<./svg-inkscape/inductanciaMutua_svg-tex.pdf, id=131, page=1, 666.99065pt x 411.03487pt>
+<./svg-inkscape/inductanciaMutua_svg-tex.pdf, id=123, page=1, 667.16519pt x 410.79724pt>
 File: ./svg-inkscape/inductanciaMutua_svg-tex.pdf Graphic file (type pdf)
 <use ./svg-inkscape/inductanciaMutua_svg-tex.pdf, page 1>
 Package pdftex.def Info: ./svg-inkscape/inductanciaMutua_svg-tex.pdf , page1 used on input line 56.
-(pdftex.def)             Requested size: 206.39685pt x 127.18742pt.
+(pdftex.def)             Requested size: 206.39685pt x 127.08255pt.
 )
-<Figuras/factorAcomp.pdf, id=134, 666.48877pt x 410.53342pt>
+<Figuras/factorAcomp.pdf, id=126, 666.48877pt x 410.53342pt>
 File: Figuras/factorAcomp.pdf Graphic file (type pdf)
 <use Figuras/factorAcomp.pdf>
-Package pdftex.def Info: Figuras/factorAcomp.pdf  used on input line 204.
+Package pdftex.def Info: Figuras/factorAcomp.pdf  used on input line 178.
 (pdftex.def)             Requested size: 206.39685pt x 127.13249pt.
-Package svg Info: Last page of `./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf' is 1 on input line 215.
+Package svg Info: Last page of `./svg-inkscape/inductanciaMutua3D_svg-tex.pdf' is 1 on input line 188.
+ (svg-inkscape/inductanciaMutua3D_svg-tex.pdf_tex
+<./svg-inkscape/inductanciaMutua3D_svg-tex.pdf, id=132, page=1, 666.99065pt x 411.03487pt>
+File: ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf Graphic file (type pdf)
+<use ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf, page 1>
+Package pdftex.def Info: ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf , page1 used on input line 56.
+(pdftex.def)             Requested size: 242.52063pt x 149.45259pt.
+)
+Package svg Info: Last page of `./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf' is 1 on input line 198.
  (svg-inkscape/inductanciaL_RX3D_svg-tex.pdf_tex
-<./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf, id=137, page=1, 666.99065pt x 411.03487pt>
+<./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf, id=134, page=1, 666.99065pt x 411.03487pt>
 File: ./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf Graphic file (type pdf)
 <use ./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf, page 1>
 Package pdftex.def Info: ./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf , page1 used on input line 56.
 (pdftex.def)             Requested size: 247.6778pt x 152.63243pt.
 )
-Package svg Info: Last page of `./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf' is 1 on input line 223.
+Package svg Info: Last page of `./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf' is 1 on input line 206.
  (svg-inkscape/inductanciaL_TX3D_svg-tex.pdf_tex
-<./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf, id=139, page=1, 666.99065pt x 411.03487pt>
+<./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf, id=136, page=1, 666.99065pt x 411.03487pt>
 File: ./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf Graphic file (type pdf)
 <use ./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf, page 1>
 Package pdftex.def Info: ./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf , page1 used on input line 56.
 (pdftex.def)             Requested size: 247.6778pt x 152.63243pt.
-)
-Package svg Info: Last page of `./svg-inkscape/inductanciaMutua3D_svg-tex.pdf' is 1 on input line 235.
- (svg-inkscape/inductanciaMutua3D_svg-tex.pdf_tex
-<./svg-inkscape/inductanciaMutua3D_svg-tex.pdf, id=144, page=1, 666.99065pt x 411.03487pt>
-File: ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf Graphic file (type pdf)
-<use ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf, page 1>
-Package pdftex.def Info: ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf , page1 used on input line 56.
-(pdftex.def)             Requested size: 247.6778pt x 152.63243pt.
-) [3 <./svg-inkscape/inductanciaRX_RX10_svg-tex.pdf> <./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf
-
-pdfTeX warning: pdflatex (file ./svg-inkscape/inductanciaTX_TX10_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
-> <./svg-inkscape/inductanciaMutua_svg-tex.pdf
+) [3 <./svg-inkscape/inductancia10_svg-tex.pdf> <./svg-inkscape/inductanciaMutua_svg-tex.pdf
 
 pdfTeX warning: pdflatex (file ./svg-inkscape/inductanciaMutua_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
 > <./Figuras/factorAcomp.pdf
 
 pdfTeX warning: pdflatex (file ./Figuras/factorAcomp.pdf): PDF inclusion: multiple pdfs with page group included in a single page
+> <./svg-inkscape/inductanciaMutua3D_svg-tex.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
 >]
-Package svg Info: Last page of `./svg-inkscape/factorAcopl3D_svg-tex.pdf' is 1 on input line 243.
+Package svg Info: Last page of `./svg-inkscape/factorAcopl3D_svg-tex.pdf' is 1 on input line 219.
  (svg-inkscape/factorAcopl3D_svg-tex.pdf_tex
-<./svg-inkscape/factorAcopl3D_svg-tex.pdf, id=163, page=1, 666.99065pt x 411.03487pt>
+<./svg-inkscape/factorAcopl3D_svg-tex.pdf, id=157, page=1, 666.99065pt x 411.03487pt>
 File: ./svg-inkscape/factorAcopl3D_svg-tex.pdf Graphic file (type pdf)
 <use ./svg-inkscape/factorAcopl3D_svg-tex.pdf, page 1>
 Package pdftex.def Info: ./svg-inkscape/factorAcopl3D_svg-tex.pdf , page1 used on input line 56.
@@ -819,9 +810,6 @@ Package pdftex.def Info: ./svg-inkscape/factorAcopl3D_svg-tex.pdf , page1 used o
 ) (ALL_xx-TIE-xxxx.bbl [4 <./svg-inkscape/inductanciaL_RX3D_svg-tex.pdf> <./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf
 
 pdfTeX warning: pdflatex (file ./svg-inkscape/inductanciaL_TX3D_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
-> <./svg-inkscape/inductanciaMutua3D_svg-tex.pdf
-
-pdfTeX warning: pdflatex (file ./svg-inkscape/inductanciaMutua3D_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
 > <./svg-inkscape/factorAcopl3D_svg-tex.pdf
 
 pdfTeX warning: pdflatex (file ./svg-inkscape/factorAcopl3D_svg-tex.pdf): PDF inclusion: multiple pdfs with page group included in a single page
@@ -836,20 +824,20 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `ALL_xx-TIE-xxxx.out' has not changed.
-(rerunfilecheck)             Checksum: A7BE7FE9DDD94692DBD59FD72CEC99E6;2034.
+(rerunfilecheck)             Checksum: 18794924BD3B9C3A5D2743D8F6938D68;2077.
  ) 
 Here is how much of TeX's memory you used:
- 21142 strings out of 467870
- 429184 string characters out of 5417870
- 853529 words of memory out of 5000000
- 49605 multiletter control sequences out of 15000+600000
- 681775 words of font info for 130 fonts, out of 8000000 for 9000
+ 21113 strings out of 467870
+ 428050 string characters out of 5417870
+ 853371 words of memory out of 5000000
+ 49583 multiletter control sequences out of 15000+600000
+ 682301 words of font info for 131 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 94i,14n,131p,1207b,1222s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on ALL_xx-TIE-xxxx.pdf (5 pages, 697610 bytes).
+ 94i,14n,131p,1207b,1237s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/Carlos/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on ALL_xx-TIE-xxxx.pdf (5 pages, 670293 bytes).
 PDF statistics:
- 281 PDF objects out of 1000 (max. 8388607)
- 45 named destinations out of 1000 (max. 500000)
- 173 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 263 PDF objects out of 1000 (max. 8388607)
+ 41 named destinations out of 1000 (max. 500000)
+ 163 words of extra memory for PDF output out of 10000 (max. 10000000)
 
