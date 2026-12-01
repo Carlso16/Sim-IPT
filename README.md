@@ -109,6 +109,8 @@ $$k = \frac{\lvert M \rvert}{\sqrt{L_{TX} L_{RX}}}$$
 
 ```text
 Sim-IPT/
+├── .gitignore                             # Exclusión de archivos auxiliares de LaTeX y temporales
+├── README.md                              # Documentación del repositorio
 ├── ALL_xx-TIE-xxxx.tex                    # Manuscrito principal en LaTeX (plantilla IEEE TIE)
 ├── IEEEtranTIE.cls                        # Clase de documento IEEE Transactions on Industrial Electronics
 ├── Trabajo_Articulo_FEM_875159_884104.pdf # Versión final compilada del artículo
@@ -116,6 +118,8 @@ Sim-IPT/
 │   ├── BIB_xx-TIE-xxxx.bib                # Base de datos bibliográfica (15 referencias)
 │   ├── IEEEtranTIE.bst                    # Estilo de bibliografía IEEE
 │   └── ...                                # Archivos auxiliares IEEEabrv / IEEEfull / IEEEexample
+├── docs/
+│   └── Cambios.png                        # Notas y criterios de revisión del trabajo
 ├── Figuras/
 │   ├── capas_acoplador.png                # Esquema 3D de capas del acoplador
 │   ├── inductancia10.svg                  # LTX y LRX frente a dz

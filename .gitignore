@@ -1,0 +1,22 @@
+# Archivos auxiliares y de compilación de LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+
+# Archivos temporales de pruebas
+test_*
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
